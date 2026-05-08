@@ -1,0 +1,14 @@
+{
+  "voter_001": {
+    "name": "Alice",
+    "has_signed": false
+  },
+  "voter_002": {
+    "name": "Bob",
+    "has_signed": false
+  },
+  "voter_003": {
+    "name": "Charlie",
+    "has_signed": false
+  }
+}
